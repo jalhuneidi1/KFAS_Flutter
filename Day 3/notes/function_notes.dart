@@ -24,6 +24,9 @@ void main() {
   // print(greet('Ali'));    //because the function is of type void, there is no return values that can be printed
   oldGreet("Jana");
   greet('Ali');
+
+  print(isAli(
+      'ali')); // will print true or false if the passed parameter passes conditions
 }
 
 /*
@@ -56,4 +59,13 @@ void oldGreet(String name) {
 String greet(String name) {
   print("Hello $name");
   return "Hello $name";
+}
+
+bool isAli(String name) {
+  // return name == 'Ali';
+  if (name == "Ali" || name == 'ali') {
+    return true;
+  } else {
+    return false;
+  }
 }
