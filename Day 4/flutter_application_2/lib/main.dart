@@ -28,14 +28,14 @@ class MyHomePage extends StatelessWidget {
         backgroundColor: Colors.deepPurple,
         shadowColor: Color.alphaBlend(Colors.purpleAccent, Colors.black),
       ),
-      body: Column(
-        children: [
-          Container(color: Colors.amber, height: 100, width: 100),
-          Container(color: Colors.red, height: 100, width: 100),
-          Container(color: Colors.blue, height: 100, width: 500)
-        ],
-        mainAxisAlignment: MainAxisAlignment.center,
-        crossAxisAlignment: CrossAxisAlignment.center,
+      body: Container(
+        child: Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
+          Image.network(
+              "https://natureconservancy-h.assetsadobe.com/is/image/content/dam/tnc/nature/en/photos/t/n/tnc_70938803_4000x2200.jpg?crop=0%2C0%2C4000%2C2200&wid=2000&hei=1100&scl=2.0",
+              height: 100,
+              width: 200),
+          Image.asset("assets/images/owl.jpg", height: 100, width: 200)
+        ]),
       ),
     );
   }
