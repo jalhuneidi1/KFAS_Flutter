@@ -28,12 +28,12 @@ class MyHomePage extends StatelessWidget {
           backgroundColor: Colors.deepPurple,
           shadowColor: Color.alphaBlend(Colors.purpleAccent, Colors.black),
         ),
-        body: Stack(
+        body: Column(
           children: [
-            Container(color: Colors.yellow, height: 100, width: 100),
-            Container(color: Colors.red, height: 75, width: 75),
-            Container(color: Colors.blue, height: 50, width: 50),
-            Container(color: Colors.black, height: 25, width: 25)
+            FloatingActionButton(onPressed: () {}),
+            IconButton(onPressed: () {}, icon: Icon(Icons.add)),
+            ElevatedButton(onPressed: () {}, child: Text("Submit")),
+            OutlinedButton(onPressed: () {}, child: Text("Data"))
           ],
         ));
   }
