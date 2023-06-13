@@ -27,12 +27,40 @@ class MyWidget extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
-          Image.asset(
-            'asset/images/cat.jpg',
-            height: 100,
-            width: 150,
+          Row(
+            children: [
+              Container(
+                padding: EdgeInsets.all(30),
+                child: Image.asset(
+                  'asset/images/cat.jpg',
+                  height: 100,
+                  width: 150,
+                ),
+              ),
+              Container(
+                padding: EdgeInsets.only(left: 5),
+                child: Text(
+                  'Name: Scottish Fold Cat',
+                  textAlign: TextAlign.left,
+                ),
+              ),
+            ],
           ),
-          Text('Scottish Fold Cat'),
+          Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Container(
+                padding: EdgeInsets.only(left: 30),
+                child: Text(
+                  'Age: 5 years old',
+                ),
+              ),
+              Container(
+                  padding: EdgeInsets.only(left: 30),
+                  child: Text('Gender: Female'))
+            ],
+          ),
         ],
       ),
     );
