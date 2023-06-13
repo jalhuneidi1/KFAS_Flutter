@@ -11,26 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a blue toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
-      ),
+      debugShowCheckedModeBanner: false,
       home: MyHomePage(),
     );
   }
@@ -42,32 +23,20 @@ class MyHomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        appBar: AppBar(
-          title: Text("Hello World"),
-          backgroundColor: Colors.deepPurple,
-        ),
-        body: Row(
-          mainAxisAlignment: MainAxisAlignment.end,
-          crossAxisAlignment: CrossAxisAlignment.end,
-          children: [
-            Text(
-              "Jana",
-              style: TextStyle(color: Colors.green, fontSize: 100),
-            ),
-            Text(
-              "Mohammed",
-              style: TextStyle(color: Colors.green, fontSize: 100),
-            ),
-            Text("Aseel"),
-          ],
-        ) /*Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+      appBar: AppBar(
+        title: Text("Hello World"),
+        backgroundColor: Colors.deepPurple,
+        shadowColor: Color.alphaBlend(Colors.purpleAccent, Colors.black),
+      ),
+      body: Column(
         children: [
-          Text("Jana"),
-          Text("Mohammed"),
-          Text("Aseel"),
+          Container(color: Colors.amber, height: 100, width: 100),
+          Container(color: Colors.red, height: 100, width: 100),
+          Container(color: Colors.blue, height: 100, width: 500)
         ],
-      ),*/
-        );
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.center,
+      ),
+    );
   }
 }
