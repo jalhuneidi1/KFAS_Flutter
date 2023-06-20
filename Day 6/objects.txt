@@ -1,0 +1,51 @@
+// objects 
+
+void main(){
+  print(Person);
+  
+  
+  //create an instance of a person
+  var person = Person(name: 'Jana', age: 26); 
+  print(person);
+  
+  print("My name is " + person.name);
+  print("My age is ${person.age}");
+  
+  var person2 = Person(name: 'Omar', age: 15);
+  print("Name: " + person2.name);
+  print("Age: ${person2.age}");
+}
+
+
+// class is used as a blueprint
+class Person{
+  final String name;
+  final int age;
+  
+  
+  Person({required this.name, required this.age});
+}
+
+
+
+
+// objects example
+
+void main(){
+
+  var car = Car(brand:'Toyota', doors: 4);
+  print("Car Brand: ${car.brand}");
+}
+
+
+// class is used as a blueprint
+class Car{
+  //final String make;
+  final String brand;
+  final int doors;
+  
+  
+  // constructor - if someone "calls you", they need to provide the following details
+  Car({ required this.brand, required this.doors});
+  
+}
